@@ -1,0 +1,45 @@
+{
+  "products": [
+    {
+      "id": "2",
+      "name": "Mechanical Keyboard",
+      "price": 4999,
+      "image": "https://images.unsplash.com/photo-1575936123452-b67c3203c357?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000"
+    },
+    {
+      "name": "Mechanical Keyboard",
+      "price": 9000,
+      "category": "sssss",
+      "image": "https://images.unsplash.com/photo-1575936123452-b67c3203c357?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8aW1hZ2V8ZW58MHx8MHx8fDA%3D&fm=jpg&q=60&w=3000",
+      "id": "5"
+    },
+    {
+      "name": "Parrot 1",
+      "price": 25000,
+      "category": "",
+      "image": "https://images.pexels.com/photos/97533/pexels-photo-97533.jpeg?cs=srgb&dl=pexels-siva301in-97533.jpg&fm=jpg",
+      "id": "6"
+    },
+    {
+      "name": "Parrot",
+      "price": 25000,
+      "category": "",
+      "image": "https://images.pexels.com/photos/97533/pexels-photo-97533.jpeg?cs=srgb&dl=pexels-siva301in-97533.jpg&fm=jpg",
+      "id": "7"
+    },
+    {
+      "id": "2c45",
+      "name": "parrot",
+      "price": 555,
+      "category": "",
+      "image": "https://images.pexels.com/photos/97533/pexels-photo-97533.jpeg?cs=srgb&dl=pexels-siva301in-97533.jpg&fm=jpg"
+    },
+    {
+      "id": "4700",
+      "name": "IT",
+      "price": 555555,
+      "category": "",
+      "image": "https://i.dell.com/is/image/DellContent/content/dam/ss2/non-product-images/video-thumbnails/2025/monitor-s3225qc-category-page-video-banner-mobile-1280x1280.png?fmt=jpg&wid=1256&hei=1080"
+    }
+  ]
+}
